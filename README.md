@@ -1,4 +1,7 @@
 # apilogger
+
+> **New services should use [v4](v4/README.md)**: structured JSON for Datadog, for both APIs and scheduled tasks (`go get github.com/sanservices/apilogger/v4`).
+
 Simple api logger for golang with the purpose of log basic information like api-key, clinet ip, request-id.
 
 # Installation
